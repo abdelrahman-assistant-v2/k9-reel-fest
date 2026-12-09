@@ -1,0 +1,74 @@
+{
+ "fraunces-900.woff": {
+  "family": "Fraunces",
+  "weight": 900,
+  "ascent": 0.978,
+  "descent": 0.255,
+  "typo": true,
+  "size": 39368
+ },
+ "fraunces-900-italic.woff": {
+  "family": "Fraunces",
+  "weight": 900,
+  "ascent": 0.978,
+  "descent": 0.255,
+  "typo": true,
+  "size": 47996
+ },
+ "jbmono-400.woff": {
+  "family": "JetBrains Mono",
+  "weight": 400,
+  "ascent": 1.02,
+  "descent": 0.3,
+  "typo": true,
+  "size": 26588
+ },
+ "jbmono-500.woff": {
+  "family": "JetBrains Mono",
+  "weight": 500,
+  "ascent": 1.02,
+  "descent": 0.3,
+  "typo": true,
+  "size": 27340
+ },
+ "notonaskh-700.woff": {
+  "family": "Noto Naskh Arabic",
+  "weight": 700,
+  "ascent": 1.069,
+  "descent": 0.634,
+  "typo": true,
+  "size": 73100
+ },
+ "plexar-400.woff": {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 400,
+  "ascent": 1.085,
+  "descent": 0.415,
+  "typo": true,
+  "size": 57864
+ },
+ "plexar-500.woff": {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 500,
+  "ascent": 1.085,
+  "descent": 0.415,
+  "typo": true,
+  "size": 61852
+ },
+ "plexar-600.woff": {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 600,
+  "ascent": 1.085,
+  "descent": 0.415,
+  "typo": true,
+  "size": 61952
+ },
+ "plexar-700.woff": {
+  "family": "IBM Plex Sans Arabic",
+  "weight": 700,
+  "ascent": 1.085,
+  "descent": 0.415,
+  "typo": true,
+  "size": 58292
+ }
+}
